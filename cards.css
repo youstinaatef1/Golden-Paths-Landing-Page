@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@200;300;400;500;600&family=Poppins:wght@400;500;600;700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Nunito', sans-serif;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    transition: all .2s linear;
+    text-transform: capitalize;
+}
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+body{
+    background: #eee;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+.container .title{
+    font-size: 3.5rem;
+    color: #262626;
+    margin-bottom: 3rem;
+    text-transform: uppercase;
+    text-align: center;
+}
+/* .container .product-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 2rem;
+} */
+ .container .product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* إجبار الصف على 3 كروت */
+    gap: 2rem;
+}
+.container .product-container .product{
+    text-align: center;
+    padding: 3rem 2rem;
+    background: #fff;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+    outline: .1rem solid #FA8112;
+    outline-offset: -1.5rem;
+    cursor: pointer;
+}
+.container .product-container .product:hover{
+    outline: .2rem solid #FA8112;
+    outline-offset: 0;
+}
+.container .product-container .product img{
+    height: 25rem;
+    width: 330px;
+}
+.container .product-container .product:hover img{
+    transform: scale(.9);
+}
+.container .product-container .product h3{
+    padding: .5rem 0;
+    font-size: 2rem;
+    color: #222222;
+}
+.container .product-container .product:hover h3{
+    color: #3B4953;
+}
+.container .product-container .product .price{
+    font-size: 2.5rem;
+    color: #FA8112;
+}
+.container .product-container .product .price:hover{
+    color: #FFA239;
+}
+#cart-icon {
+    color: #FA8112;
+    position: relative;
+    left: 1700px;
+    bottom: 20px;
+    font-size: 2rem;
+    cursor: pointer; 
+}
+#cart-icon:hover{
+    color: #262626;
+}
+#card-back{
+    color: #FA8112;
+    position: relative;
+    left: 15px;
+    bottom: 20px; 
+    font-size: 1.8rem;
+    cursor: pointer; 
+}
+#card-back:hover{
+    color: #262626;
+}
+.container .search{
+    display: flex;
+    padding: 70px 0;
+    justify-content: space-between;
+}
+.container .search h1{
+    letter-spacing: 3px;
+    display: inline-block;
+    border-bottom: 2px solid #262626;
+    padding-bottom: 10px;
+}
+.container .search input{
+    width: 60%;
+    padding: 5px 16px;
+    background: transparent;
+    border: 1px solid #262626;
+    font-size: 20px;
+    text-transform: capitalize;
+    letter-spacing: 3px;
+    outline: none;
+}
+.container .search input::placeholder{
+    color: #FF7F11;
+    font-weight: 500;
+   
+}
